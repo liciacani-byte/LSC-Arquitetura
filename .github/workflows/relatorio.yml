@@ -1,8 +1,8 @@
-name: Relatório Diário 18h
+name: Relatório Semanal de Produção
 
 on:
   schedule:
-    - cron: '0 21 * * 1-5'
+    - cron: '0 21 * * 5'
   workflow_dispatch:
 
 jobs:
